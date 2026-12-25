@@ -1,6 +1,6 @@
 # Ciberseguridad estratégica: defiende tu futuro digital
 
-Workshop de Coderhouse completado el **25 de diciembre de 2026**. Este repositorio reúne el certificado y los trabajos que entregué durante el curso.
+Workshop de Coderhouse completado en **2026**. Este repositorio reúne el certificado y los trabajos que entregué durante el curso.
 
 ## Contenido
 
@@ -33,7 +33,7 @@ Workshop de Coderhouse completado el **25 de diciembre de 2026**. Este repositor
 
 ## Evidencias
 
-Las capturas de `evidencias/` son resultados reales obtenidos el 25/12/2026 sobre una URL de práctica del curso. El enlace nunca se abrió en el navegador: se analizó solo a través de las herramientas.
+Las capturas de `evidencias/` son resultados reales obtenidos en 2026 sobre una URL de práctica del curso. El enlace nunca se abrió en el navegador: se analizó solo a través de las herramientas.
 
 ## Uso de IA
 
